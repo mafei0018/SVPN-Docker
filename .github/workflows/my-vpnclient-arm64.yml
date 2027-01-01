@@ -4,8 +4,8 @@ on:
   workflow_dispatch:
 
 jobs:
-  build:
-    runs-on: ARM64
+   build:
+    runs-on: ubuntu-latest
     steps:
       -
         name: Docker meta
