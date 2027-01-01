@@ -12,7 +12,7 @@ jobs:
         id: meta
         uses: docker/metadata-action@v5
         with:
-          images: softethervpn/vpnclient-arm64
+          images: mafei0018/svpn-docker
           tags: |
             # set latest tag for default branch
             type=raw,value=latest,enable={{is_default_branch}}
