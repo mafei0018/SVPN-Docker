@@ -1,4 +1,4 @@
-name: vpnclient ARM64
+name: vpnclient as builder
 
 on:
   workflow_dispatch:
