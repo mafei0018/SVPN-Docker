@@ -1,4 +1,4 @@
-name: vpnclient ARM64 and Push Docker Image
+name: vpnclient ARM64
 
 on:
   workflow_dispatch:
